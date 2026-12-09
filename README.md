@@ -3,12 +3,21 @@
 **Nickname: Alif**
 
 # 💫 About Me
-💻 I’m currently working on Machine Learning and data processing  
-🤝 I’m looking to collaborate on AI & automation-based projects  
-🧠 I’m looking for help with advanced AI and Quantum Computing  
-🌱 I’m currently learning Python, Machine Learning & Quantum Programming  
-⚙️ Also learning automation simulation design using C++  
-⚡ Fun fact: I learn coding faster when I’m obsessed with solving problems 😄
+
+💻 I’m currently working on Machine Learning, Deep Learning, and Data Processing.
+
+🤝 I’m looking to collaborate on AI, Automation, and Scientific Computing projects.
+
+🧠 I’m interested in exploring Advanced AI, Neural Network Architecture, and Quantum Computing.
+
+🌱 I’m currently learning Python, PyTorch, Rust, Machine Learning, and Quantum Programming with Qiskit.
+
+⚙️ Exploring Systems Programming, Algorithm Design, and Automation Simulation using C++.
+
+🔬 My research interests include Artificial Intelligence, Quantum Machine Learning, and High-Performance Computing.
+
+⚡ Fun fact: I learn fastest when I'm deeply obsessed with solving challenging problems! 😄
+
 
 ---
 

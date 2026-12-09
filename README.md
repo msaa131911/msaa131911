@@ -16,7 +16,7 @@
 
 🔬 My research interests include Artificial Intelligence, Quantum Machine Learning, and High-Performance Computing.
 
-⚡ Fun fact: I learn fastest when I'm deeply obsessed with solving challenging problems! 😄
+
 
 
 ---
